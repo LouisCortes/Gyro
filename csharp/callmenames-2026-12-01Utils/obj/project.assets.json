@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {
       "CommunityToolkit.HighPerformance/8.2.2": {
@@ -3036,20 +3036,20 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\corte\\.nuget\\packages\\": {}
+    "C:\\Users\\conta\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Gyro\\csharp\\callmenames-2026-12-01Utils\\callmenames-2026-12-01Utils.csproj",
+      "projectUniqueName": "D:\\_DanceTool\\GIT\\Gyro\\Gyro\\csharp\\callmenames-2026-12-01Utils\\callmenames-2026-12-01Utils.csproj",
       "projectName": "callmenames-2026-12-01Utils",
-      "projectPath": "D:\\Gyro\\csharp\\callmenames-2026-12-01Utils\\callmenames-2026-12-01Utils.csproj",
-      "packagesPath": "C:\\Users\\corte\\.nuget\\packages\\",
-      "outputPath": "D:\\Gyro\\csharp\\callmenames-2026-12-01Utils\\obj\\",
+      "projectPath": "D:\\_DanceTool\\GIT\\Gyro\\Gyro\\csharp\\callmenames-2026-12-01Utils\\callmenames-2026-12-01Utils.csproj",
+      "packagesPath": "C:\\Users\\conta\\.nuget\\packages\\",
+      "outputPath": "D:\\_DanceTool\\GIT\\Gyro\\Gyro\\csharp\\callmenames-2026-12-01Utils\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "D:\\Gyro\\csharp\\callmenames-2026-12-01Utils\\NuGet.Config",
-        "C:\\Users\\corte\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "D:\\_DanceTool\\GIT\\Gyro\\Gyro\\csharp\\callmenames-2026-12-01Utils\\NuGet.Config",
+        "C:\\Users\\conta\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -3060,7 +3060,6 @@
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         }
@@ -3074,12 +3073,10 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      },
-      "SdkAnalysisLevel": "10.0.400"
+      }
     },
     "frameworks": {
       "net8.0": {
-        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "VL.Core": {
@@ -3098,26 +3095,12 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[8.0.31, 8.0.31]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.31, 8.0.31]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Ref",
-            "version": "[8.0.31, 8.0.31]"
-          }
-        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
