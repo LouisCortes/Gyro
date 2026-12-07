@@ -1,33 +1,42 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <PublicChannels>
+  <Channel Name="A_X" Type="Float32 [Primitive]" />
   <Channel Name="A_X1" Type="Float32 [Primitive]" />
   <Channel Name="A_X2" Type="Float32 [Primitive]" />
   <Channel Name="A_X3" Type="Float32 [Primitive]" />
+  <Channel Name="A_Y" Type="Float32 [Primitive]" />
   <Channel Name="A_Y1" Type="Float32 [Primitive]" />
   <Channel Name="A_Y2" Type="Float32 [Primitive]" />
   <Channel Name="A_Y3" Type="Float32 [Primitive]" />
+  <Channel Name="A_Z" Type="Float32 [Primitive]" />
   <Channel Name="A_Z1" Type="Float32 [Primitive]" />
   <Channel Name="A_Z2" Type="Float32 [Primitive]" />
   <Channel Name="A_Z3" Type="Float32 [Primitive]" />
-  <Channel Name="D_X1" Type="Float32 [Primitive]" />
+  <Channel Name="D_X" Type="Boolean [Primitive]" />
+  <Channel Name="D_X1" Type="Boolean [Primitive]" />
   <Channel Name="D_X2" Type="Float32 [Primitive]" />
   <Channel Name="D_X3" Type="Float32 [Primitive]" />
+  <Channel Name="D_Y" Type="Float32 [Primitive]" />
   <Channel Name="D_Y1" Type="Float32 [Primitive]" />
   <Channel Name="D_Y2" Type="Float32 [Primitive]" />
   <Channel Name="D_Y3" Type="Float32 [Primitive]" />
   <Channel Name="G_LFO_value" Type="Float32 [Primitive]" />
   <Channel Name="LFO_MapMirror" Type="Float32 [Primitive]" />
   <Channel Name="LFO_RemapPeriod" Type="Float32 [Primitive]" />
+  <Channel Name="M_G" Type="Float32 [Primitive]" />
   <Channel Name="M_G1" Type="Float32 [Primitive]" />
   <Channel Name="M_G2" Type="Float32 [Primitive]" />
   <Channel Name="M_G3" Type="Float32 [Primitive]" />
+  <Channel Name="R_H" Type="Float32 [Primitive]" />
   <Channel Name="R_H1" Type="Float32 [Primitive]" />
   <Channel Name="R_H2" Type="Float32 [Primitive]" />
   <Channel Name="R_H3" Type="Float32 [Primitive]" />
+  <Channel Name="R_V" Type="Float32 [Primitive]" />
   <Channel Name="R_V1" Type="Float32 [Primitive]" />
   <Channel Name="R_V2" Type="Float32 [Primitive]" />
   <Channel Name="R_V3" Type="Float32 [Primitive]" />
   <Channel Name="Sound" Type="Float32 [Primitive]" />
+  <Channel Name="T" Type="Float32 [Primitive]" />
   <Channel Name="T1" Type="Float32 [Primitive]" />
   <Channel Name="T2" Type="Float32 [Primitive]" />
   <Channel Name="T3" Type="Float32 [Primitive]" />
