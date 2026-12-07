@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "j3kpC2HxY08=",
+  "dgSpecHash": "Ftm2lj4wyAc=",
   "success": true,
   "projectFilePath": "D:\\_DanceTool\\GIT\\Gyro\\Gyro\\csharp\\callmenames-2026-12-01Utils\\callmenames-2026-12-01Utils.csproj",
   "expectedPackageFiles": [
@@ -53,7 +53,10 @@
     "C:\\Users\\conta\\.nuget\\packages\\system.threading.overlapped\\4.3.0\\system.threading.overlapped.4.3.0.nupkg.sha512",
     "C:\\Users\\conta\\.nuget\\packages\\system.threading.tasks\\4.3.0\\system.threading.tasks.4.3.0.nupkg.sha512",
     "C:\\Users\\conta\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512",
-    "C:\\Users\\conta\\.nuget\\packages\\vl.core\\2025.7.4\\vl.core.2025.7.4.nupkg.sha512"
+    "C:\\Users\\conta\\.nuget\\packages\\vl.core\\2025.7.4\\vl.core.2025.7.4.nupkg.sha512",
+    "C:\\Users\\conta\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\conta\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\conta\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
   ],
   "logs": []
 }
