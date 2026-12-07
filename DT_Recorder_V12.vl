@@ -12669,7 +12669,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="AoDJtIDcwSYLdvyHJE8agQ" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="UYpy7uq5OBBO5qwXEJZSfO" Name="Bounds" Kind="InputPin" DefaultValue="2207, 90, 353, 431" />
+            <Pin Id="UYpy7uq5OBBO5qwXEJZSfO" Name="Bounds" Kind="InputPin" DefaultValue="592, 197, 353, 431" />
             <Pin Id="GfeYAiFTs6MQc5GZHZHTFT" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="LLOkUkqjMhVLCXMmDjGQz9" Name="Bound to Document" Kind="InputPin" DefaultValue="True" />
             <Pin Id="HesD8BhnZK8QczPY8lsJZg" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -13474,7 +13474,7 @@
               <Choice Kind="ProcessAppFlag" Name="RenderWindow" />
             </p:NodeReference>
             <Pin Id="Fg3GgImxsb6LipXJ6bLuf9" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="THphPv6djbdL3ncASW5n9y" Name="Bounds" Kind="InputPin" DefaultValue="1807.3334, 64.666664, 940.6667, 640.6667">
+            <Pin Id="THphPv6djbdL3ncASW5n9y" Name="Bounds" Kind="InputPin" DefaultValue="297.6, 112, 940, 640">
               <p:TypeAnnotation LastCategoryFullName="2D" LastDependency="CoreLibBasics.vl">
                 <Choice Kind="TypeFlag" Name="Rectangle" />
               </p:TypeAnnotation>
@@ -13991,7 +13991,7 @@
                 <Pin Id="KnQqHiH7a9GMw44HiCKHMZ" Name="Last Error" Kind="OutputPin" />
                 <Pin Id="AYdQBFXIrTrM03JdiPhHtn" Name="Is ASIO" Kind="OutputPin" />
               </Node>
-              <Pad Id="CCvSlnL7mB9PavJSx9JMgq" Comment="Driver" Bounds="-113,1419,270,15" ShowValueBox="true" isIOBox="true" Value="WASAPI: Current System Device">
+              <Pad Id="CCvSlnL7mB9PavJSx9JMgq" Comment="Driver" Bounds="-113,1419,277,15" ShowValueBox="true" isIOBox="true" Value="WASAPI: Current System Device">
                 <p:TypeAnnotation LastCategoryFullName="Audio" LastDependency="VL.Audio.vl">
                   <Choice Kind="TypeFlag" Name="AudioDevice" />
                 </p:TypeAnnotation>
@@ -14977,7 +14977,7 @@
             <Pin Id="P56g3Bx6eckLbT0z9uThck" Name="Path" Kind="OutputPin" IsHidden="true" />
             <Pin Id="Kyz46T2eR3nL7HajY275Go" Name="Author" Kind="InputPin" IsHidden="true" />
           </Node>
-          <Pad Id="QtQd1tRWkyjPwdMZUYb1wj" Comment="AccelerationY" Bounds="711,2081,28,15" ShowValueBox="true" isIOBox="true" Value="A_Y">
+          <Pad Id="QtQd1tRWkyjPwdMZUYb1wj" Comment="AccelerationY" Bounds="711,2051,28,15" ShowValueBox="true" isIOBox="true" Value="A_Y">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -15311,7 +15311,7 @@
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="GYPi0NBKEQxMaSoNUimApW" Comment="NBR" Bounds="1109,1970,35,15" ShowValueBox="true" isIOBox="true" Value="3">
+          <Pad Id="GYPi0NBKEQxMaSoNUimApW" Comment="NBR" Bounds="1109,1970,35,15" ShowValueBox="true" isIOBox="true" Value="1">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -15645,6 +15645,6 @@
   <NugetDependency Id="UIEPPra9KfKLHAMaXEw4is" Location="VL.IO.OSC" Version="2.0.9" />
   <NugetDependency Id="C8xQ6XkudJuMClwHIVNwqM" Location="VL.Stride.TextureFX" Version="2025.7.4" />
   <NugetDependency Id="O1ylOXHrSkUMepcMJFB928" Location="VL.Audio" Version="1.9.19" />
-  <ProjectDependency Location="../Gyro/Gyro/csharp/callmenames-2026-12-01Utils/callmenames-2026-12-01Utils.csproj" />
   <NugetDependency Id="QOPYsrX4VXQOCeDbiFBBMT" Location="VL.IO.Midi" Version="2.1.1" />
+  <ProjectDependency Location="../../Gyro/csharp/callmenames-2026-12-01Utils/callmenames-2026-12-01Utils.csproj" />
 </Document>
