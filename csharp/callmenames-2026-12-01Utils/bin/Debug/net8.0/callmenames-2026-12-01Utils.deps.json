@@ -18,8 +18,7 @@
         "runtime": {
           "lib/net7.0/CommunityToolkit.HighPerformance.dll": {
             "assemblyVersion": "8.2.0.0",
-            "fileVersion": "8.2.2.1",
-            "localPath": "CommunityToolkit.HighPerformance.dll"
+            "fileVersion": "8.2.2.1"
           }
         }
       },
@@ -30,8 +29,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -42,8 +40,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -51,8 +48,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -65,8 +61,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Logging.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.Logging.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -77,8 +72,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1325.6609",
-            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
+            "fileVersion": "8.0.1325.6609"
           }
         }
       },
@@ -86,8 +80,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.ObjectPool.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53112",
-            "localPath": "Microsoft.Extensions.ObjectPool.dll"
+            "fileVersion": "8.0.23.53112"
           }
         }
       },
@@ -99,8 +92,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.224.6711",
-            "localPath": "Microsoft.Extensions.Options.dll"
+            "fileVersion": "8.0.224.6711"
           }
         }
       },
@@ -108,8 +100,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "Microsoft.Extensions.Primitives.dll"
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -117,8 +108,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Win32.SystemEvents.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "Microsoft.Win32.SystemEvents.dll"
+            "fileVersion": "8.0.23.53103"
           }
         },
         "runtimeTargets": {
@@ -126,8 +116,7 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "runtimes/win/lib/net8.0/Microsoft.Win32.SystemEvents.dll"
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -135,8 +124,7 @@
         "runtime": {
           "lib/netstandard2.0/NuGet.Versioning.dll": {
             "assemblyVersion": "6.12.1.1",
-            "fileVersion": "6.12.1.1",
-            "localPath": "NuGet.Versioning.dll"
+            "fileVersion": "6.12.1.1"
           }
         }
       },
@@ -144,8 +132,7 @@
         "runtime": {
           "lib/netstandard2.0/ServiceWire.dll": {
             "assemblyVersion": "5.5.4.0",
-            "fileVersion": "5.5.4.0",
-            "localPath": "ServiceWire.dll"
+            "fileVersion": "5.5.4.0"
           }
         }
       },
@@ -156,8 +143,7 @@
         "runtime": {
           "lib/net8.0/Stride.Core.dll": {
             "assemblyVersion": "4.2.1.1",
-            "fileVersion": "4.2.1.1",
-            "localPath": "Stride.Core.dll"
+            "fileVersion": "4.2.1.1"
           }
         }
       },
@@ -168,8 +154,7 @@
         "runtime": {
           "lib/net8.0/Stride.Core.Mathematics.dll": {
             "assemblyVersion": "4.2.1.1",
-            "fileVersion": "4.2.1.1",
-            "localPath": "Stride.Core.Mathematics.dll"
+            "fileVersion": "4.2.1.1"
           }
         }
       },
@@ -177,8 +162,7 @@
         "runtime": {
           "lib/net8.0/System.CodeDom.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "System.CodeDom.dll"
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -189,8 +173,7 @@
         "runtime": {
           "lib/net8.0/System.Drawing.Common.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53105",
-            "localPath": "System.Drawing.Common.dll"
+            "fileVersion": "8.0.23.53105"
           }
         }
       },
@@ -198,8 +181,7 @@
         "runtime": {
           "lib/net6.0/System.Interactive.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.1.35981",
-            "localPath": "System.Interactive.dll"
+            "fileVersion": "6.0.1.35981"
           }
         }
       },
@@ -210,8 +192,7 @@
         "runtime": {
           "lib/net8.0/System.Management.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "System.Management.dll"
+            "fileVersion": "8.0.23.53103"
           }
         },
         "runtimeTargets": {
@@ -219,8 +200,7 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103",
-            "localPath": "runtimes/win/lib/net8.0/System.Management.dll"
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -228,8 +208,7 @@
         "runtime": {
           "lib/net6.0/System.Reactive.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.0.1",
-            "localPath": "System.Reactive.dll"
+            "fileVersion": "6.0.0.1"
           }
         }
       },
@@ -250,8 +229,7 @@
         "runtime": {
           "lib/net8.0/VL.Core.dll": {
             "assemblyVersion": "2025.7.0.0",
-            "fileVersion": "2025.7.4.1",
-            "localPath": "VL.Core.dll"
+            "fileVersion": "2025.7.4.1"
           }
         }
       }
