@@ -9638,6 +9638,44 @@
                 <p:sliderdirection p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.SliderDirectionEnum">Vertical</p:sliderdirection>
               </p:ValueBoxSettings>
             </Pad>
+            <Node Bounds="1700,910,65,19" Id="QJN8raRTIRPL7ecDdk2MEU">
+              <p:NodeReference LastCategoryFullName="Animation" LastDependency="VL.CoreLib.vl">
+                <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+                <Choice Kind="ProcessAppFlag" Name="Damper" />
+              </p:NodeReference>
+              <Pin Id="UIUDhYaX7ThOGe12B2UmKl" Name="Node Context" Kind="InputPin" IsHidden="true" />
+              <Pin Id="IiJPPIdLbIxNqS3Hmz6vMp" Name="Clock" Kind="InputPin" IsHidden="true" />
+              <Pin Id="Q5oStpTDA6JQcU9oTqRUFB" Name="New Clock" Kind="InputPin" IsHidden="true" />
+              <Pin Id="TZ0KO8gRBYCOIpxyFihEXE" Name="Goto Position" Kind="InputPin" />
+              <Pin Id="OgXqryCsHo9Lw4tGqfY6fB" Name="Filter Time" Kind="InputPin" DefaultValue="2" />
+              <Pin Id="KSYtSf2E3xxOHHvRgDKoqH" Name="Cyclic" Kind="InputPin" />
+              <Pin Id="TEvf3pnZ1CqMOeM3u3D6eV" Name="Jump" Kind="InputPin" />
+              <Pin Id="HmOKfinnDSqN0zfOzWifO6" Name="Position" Kind="OutputPin" />
+              <Pin Id="SZuX6XYTwWqO8OuOm51RPt" Name="Velocity" Kind="OutputPin" />
+              <Pin Id="SWK1jyKhSq5L2VPdby5ULQ" Name="Acceleration" Kind="OutputPin" />
+              <Pin Id="JshX5fq2XIwPee2qMZ5IS1" Name="Function" Kind="OutputPin" IsHidden="true" />
+              <Pin Id="GZ4mz0fn2jBNG2Nuu0lvBi" Name="Has Changed" Kind="OutputPin" />
+              <Pin Id="EJUeldRP0RjLVXd3AHchas" Name="Force New Func" Kind="InputPin" IsHidden="true" />
+            </Node>
+            <Node Bounds="1909,930,65,19" Id="PoAK2zVKVYKNJf5hOejTnm">
+              <p:NodeReference LastCategoryFullName="Animation" LastDependency="VL.CoreLib.vl">
+                <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+                <Choice Kind="ProcessAppFlag" Name="Damper" />
+              </p:NodeReference>
+              <Pin Id="LIGtXE0BnbiMUVSjIuWNp4" Name="Node Context" Kind="InputPin" IsHidden="true" />
+              <Pin Id="PRlZsCnVWUMPNLeAZstaTW" Name="Clock" Kind="InputPin" IsHidden="true" />
+              <Pin Id="EWCWZkQED0DMoA1Sop6e24" Name="New Clock" Kind="InputPin" IsHidden="true" />
+              <Pin Id="JRdjsk0KVMXQcvLafOImyj" Name="Goto Position" Kind="InputPin" />
+              <Pin Id="TPcy37mjLrHPRYl8XG84Re" Name="Filter Time" Kind="InputPin" DefaultValue="2" />
+              <Pin Id="MPHzwjpTJQzMZjewl3PVAF" Name="Cyclic" Kind="InputPin" />
+              <Pin Id="NNz4BQb4xFjOTZynLRKhqT" Name="Jump" Kind="InputPin" />
+              <Pin Id="PC4HQxy38rfNVL8szWMrvX" Name="Position" Kind="OutputPin" />
+              <Pin Id="MWJE7O9JBoOQX4qLTiETFj" Name="Velocity" Kind="OutputPin" />
+              <Pin Id="MVl3ASsam3pQPAuBDyYjBL" Name="Acceleration" Kind="OutputPin" />
+              <Pin Id="JQHx53EHb1lLlnTg4EF0hK" Name="Function" Kind="OutputPin" IsHidden="true" />
+              <Pin Id="Kt06SRtu8fXOsTnJiTcoyV" Name="Has Changed" Kind="OutputPin" />
+              <Pin Id="BVAMTO3hG0rNOpTvWT3Wkx" Name="Force New Func" Kind="InputPin" IsHidden="true" />
+            </Node>
           </Canvas>
           <Patch Id="DfuLlFo4577P4QmdoHkDBy" Name="Create" />
           <Patch Id="DJSP1XPBqDXPK6eRoeRfA4" Name="Update">
@@ -9777,12 +9815,10 @@
           <Link Id="LHbxuUQFEo2LISBS4IdnBc" Ids="LQTvBSqLjQNMihCBRvb9HC,QMuMgOfLcYyMMcgkQfs8nf" />
           <Link Id="Qs9ZEdUoJFLOQcMni88qZl" Ids="AQ0eCG0iTdFPbhxUE8hZTw,TATZGnoayPJP6iyKwchvmD" />
           <Link Id="BHz34jM3aoMMi1ujyK4EDj" Ids="HeH06RLGpHSObsYvgblHwm,JFs6vfNdXdYP4qBlscDgwB" />
-          <Link Id="HH3P44TO32VNhQ175JdDKM" Ids="Q6KftBTRkenPiemOkbdlUI,RTUK7jhkwE6N9NU4g2jRmh" />
           <Link Id="FkTSKSSe25tMYhg5rZNkrk" Ids="K76hiSwpoqBM6SFXKu4IYi,HYnopk7N8uyOkhprQlNweT" />
           <Link Id="VuukVJYwEVGPM5SohV7hKZ" Ids="FfbozcQX01gNOM6iwQyleX,VnOWfa8K4ayLJUNj6Kdnfg" />
           <Link Id="HxP3VORHXImLdYpvReZpnT" Ids="CJS8KV3rS57MyMnblHA3H2,RjelULiAgSmNRr6YP27rnd" />
           <Link Id="NhilAGOcx42MZiapJiSOTm" Ids="MiT0BGXLodJOGWg5rB9u3O,RLhGGRp4n3lMIJhBVId26H" />
-          <Link Id="LkQEFV8bEbnMuHrj74gBeC" Ids="LI2Rg6sNWNtMKgAfVXildi,OKswv1UslC0LNt3AOjrWOy" />
           <Link Id="GRLMjzqv5HrPXZAX0KUas6" Ids="IHkLpBylKGSQQCIUX88Hy3,BXDFvCkqWY0NKgXBi2bEpx" />
           <Link Id="Fo1GwhVOjELPcLyvkP1SPN" Ids="AgHFRb52XK8M3fagKKfIKr,G7MFefKAWh0L2H42Dc7HP0" />
           <Link Id="M3QVJwpQcIZN07xcV2EyLn" Ids="IixrFnNEwD5PilcQejqhFK,JiOjEbMPt2ULwQ5j145dfH" />
@@ -9813,6 +9849,10 @@
           <Link Id="Q0BjWrA5IVzMSKK19CYtcZ" Ids="FCeCsTgwuKCO9tzB4nZ5ud,Sg0Ne29uZiMOtk0jfCs9Oy" />
           <Link Id="OlwWy4ugELzLxqSbk6TuP8" Ids="V8NZv7Ko4E2PQkfIHP72j0,NSxJTEGLnQKL34rTRyR2k1" />
           <Link Id="GgXpSesxiuiQWPKWc3E85J" Ids="HjQpilhS6rOLIgMHEAg0Cl,RMDVcsgZdbWNRKsm0QLy9S" />
+          <Link Id="PwdZOQZPGATLl63d0V34rA" Ids="Q6KftBTRkenPiemOkbdlUI,TZ0KO8gRBYCOIpxyFihEXE" />
+          <Link Id="NjD6PPxqQaVMzSYQPMqRcV" Ids="HmOKfinnDSqN0zfOzWifO6,RTUK7jhkwE6N9NU4g2jRmh" />
+          <Link Id="PkDfHjHIfXjN8cCuQZCvck" Ids="PC4HQxy38rfNVL8szWMrvX,OKswv1UslC0LNt3AOjrWOy" />
+          <Link Id="R1qwj77rFKRQFsjGlvvmUN" Ids="LI2Rg6sNWNtMKgAfVXildi,JRdjsk0KVMXQcvLafOImyj" />
         </Patch>
       </Node>
       <!--
@@ -14898,7 +14938,7 @@
               <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Toggle</p:buttonmode>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="DW2QIGNd3ZvNavNV3hlxLh" Comment="NbrCC" Bounds="1215,2111,35,15" ShowValueBox="true" isIOBox="true" Value="22">
+          <Pad Id="DW2QIGNd3ZvNavNV3hlxLh" Comment="NbrCC" Bounds="1215,2111,35,15" ShowValueBox="true" isIOBox="true" Value="0">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="Integer32" />
             </p:TypeAnnotation>
