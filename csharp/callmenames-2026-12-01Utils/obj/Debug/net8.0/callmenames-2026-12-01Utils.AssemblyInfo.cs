@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("callmenames-2026-12-01Utils")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f22d1ad258d60ac8bc9f593f522db138de02265e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f336b5a542fbea64fcd67e800fbd7e959e8ec03a")]
 [assembly: System.Reflection.AssemblyProductAttribute("callmenames-2026-12-01Utils")]
 [assembly: System.Reflection.AssemblyTitleAttribute("callmenames-2026-12-01Utils")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
